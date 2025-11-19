@@ -1,0 +1,64 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django specific
+*.log
+db.sqlite3
+*.pot
+*.pyc
+
+# Ignore Django secret key file if you have one
+.env
+*.env
+
+# Keras / TensorFlow models
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+
+# VSCode / JetBrains IDEs
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Node modules (frontend)
+anaemia_detection_frontend/node_modules/
+
+# Production build (if any)
+anaemia_detection_frontend/build/
+
+# React dev logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# If using Linux file watchers
+*.swp
+*.swo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Git LFS pointer files
+*.lfs
+
+# Kaggle dataset (optional if too large or already uploaded elsewhere)
+kaggle/
+
+# Coverage / testing
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
